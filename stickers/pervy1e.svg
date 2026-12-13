@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f43f5e"/>
+      <stop offset="1" stop-color="#be123c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="246" fill="url(#pv-bg)"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="6"/>
+  <polygon points="256,96 274,150 332,150 285,184 303,238 256,204 209,238 227,184 180,150 238,150" fill="#ffffff"/>
+  <text x="256" y="300" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="45" font-weight="800" fill="#ffffff" letter-spacing="1">ДВИЖЕНИЕ</text>
+  <text x="256" y="352" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="45" font-weight="800" fill="#ffffff" letter-spacing="2">ПЕРВЫХ</text>
+  <rect x="196" y="382" width="120" height="4" rx="2" fill="#ffffff" opacity="0.7"/>
+  <text x="256" y="424" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff" opacity="0.88" letter-spacing="2">БУДЬ ПЕРВЫМ</text>
+</svg>

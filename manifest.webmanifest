@@ -1,0 +1,19 @@
+{
+  "name": "Коллаж — студия коллажей",
+  "short_name": "Коллаж",
+  "description": "Точный конструктор коллажей: шаблоны, сетки, типографика и экспорт в полном разрешении.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f6",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

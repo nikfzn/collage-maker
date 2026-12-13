@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="yu-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="246" fill="url(#yu-bg)"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="6"/>
+  <polygon points="256,92 279,153 344,153 292,191 311,252 256,215 201,252 220,191 168,153 233,153" fill="#ffffff"/>
+  <polygon points="256,120 271,160 314,160 279,185 292,226 256,201 220,226 233,185 198,160 241,160" fill="#dc2626"/>
+  <text x="256" y="336" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff" letter-spacing="3">ЮНАРМИЯ</text>
+  <rect x="166" y="358" width="180" height="4" rx="2" fill="#ffffff" opacity="0.6"/>
+  <text x="256" y="402" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff" opacity="0.88" letter-spacing="4">РОССИИ</text>
+</svg>
